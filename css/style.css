@@ -1,0 +1,39 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #173b67;
+    font-weight: bold;
+}
+
+h3 {
+    color: #173b67;
+    font-size: 22px;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+#studentsContainer {
+    line-height: 2;
+}
+
+#mercyReport {
+    line-height: 2;
+}
